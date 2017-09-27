@@ -13,12 +13,12 @@ Make sure to set up the following:
 
 ### Assignment
 
-- Create your own screen drawing in response to the exhibition theme, _Between Either and Or_.
+- Create your own self-portrait screen drawing.
 - Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a basic example of a p5 drawing: [Sketch](https://alpha.editor.p5js.org/projects/SyzYISCi)
 
 ### Quiz
 
-Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/). The quiz was designed by the good people at NYU's ITP program.
+Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/). We'll discuss answers next week in class. This quiz was designed by the good people at NYU's ITP program.
 
 ### Read and watch for next week
 
